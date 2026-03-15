@@ -9,7 +9,7 @@ const Navbar = () => {
     <div className="bg-slate-900">
       <nav className="flex justify-between items-center h-20 max-w-6xl mx-auto px-4">
         <NavLink to="/">
-          <img src="../logo.png" className="h-12" />
+          <img src="/logo.png" alt="Cartify Logo" className="h-12" />
         </NavLink>
 
         <div className="flex items-center gap-6 text-white">
